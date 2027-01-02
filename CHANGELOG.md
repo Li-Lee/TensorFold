@@ -4,6 +4,8 @@ Each release's page on GitHub has its notes and measurements. See [the 1.0.0 rel
 
 ## Unreleased
 
+- **Hy4 chat templates:** honor thinking-off requests consistently across rendered prompts and reply metadata. Thanks to @aakaash9.
+
 - **DSML tool-call parsing:** recover drifted duplicate or echoed `string=` parameter attributes identically in whole-reply and streaming parsers. Thanks to @lxman.
 
 - **CI perf golden verification:** fail cleanly with an explicit error when `TF_GOLDEN_TOKEN_HASHES` is not a JSON object instead of crashing with `AttributeError`. Thanks to @Bizuayeu.
