@@ -4,6 +4,8 @@ Each release's page on GitHub has its notes and measurements. See [the 1.0.0 rel
 
 ## Unreleased
 
+- **Session receipt chain tool:** enforce the 256-level JSON container nesting ceiling before parsing to match the Zig verifier without deep-recursion tracebacks. Thanks to @Haki0x.
+
 Eliminate per-step heap allocations and quadratic scans in lane scheduling and Responses event logging.
 
 Reduce RDMA/TP spin clock churn and transient staging allocations across fabric and CUDA paths.
