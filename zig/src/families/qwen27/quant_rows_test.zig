@@ -303,8 +303,8 @@ test "half operands keep simd_qmm's fp32 bits; planted inputs past half's range 
         e.end();
         cb.commit();
         cb.wait();
-        if (pass == 0) for (flags.slice(u32, 8), 0..) |w, idx| {
-            try std.testing.expect((idx == 5) == (w == 0));
+        if (pass == 0) for (flags.slice(u32, 2 * (k / 64)), 0..) |w, idx| {
+            try std.testing.expect((idx == k / 64 + 1) == (w == 0));
         };
     }
     try std.testing.expectEqualSlices(u16, outs[0].slice(u16, r * n), outs[1].slice(u16, r * n));
