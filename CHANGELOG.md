@@ -4,6 +4,8 @@ Each release's page on GitHub has its notes and measurements. See [the 1.0.0 rel
 
 ## Unreleased
 
+- **DSML tool-call parsing:** recover drifted duplicate or echoed `string=` parameter attributes identically in whole-reply and streaming parsers. Thanks to @lxman.
+
 - **CI perf golden verification:** fail cleanly with an explicit error when `TF_GOLDEN_TOKEN_HASHES` is not a JSON object instead of crashing with `AttributeError`. Thanks to @Bizuayeu.
 
 - **Session receipt chain tool:** enforce the 256-level JSON container nesting ceiling before parsing to match the Zig verifier without deep-recursion tracebacks. Thanks to @Haki0x.
